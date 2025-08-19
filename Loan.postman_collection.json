@@ -1,0 +1,305 @@
+{
+	"info": {
+		"_postman_id": "e5332423-0021-44c1-82e7-1dd6385df15d",
+		"name": "Loan",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "6503254"
+	},
+	"item": [
+		{
+			"name": "login",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"email\": \"armondbaghumyan94@gmail.com\",\n    \"password\": \"test12345!\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/auth/login",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"auth",
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "set admin role",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJSUzI1NiIsImtpZCI6ImJjNDAxN2U3MGE4MWM5NTMxY2YxYjY4MjY4M2Q5OThlNGY1NTg5MTkiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJodHRwczovL3NlY3VyZXRva2VuLmdvb2dsZS5jb20vbXktcHJvamVjdC05MzYwNS00NTI2MTYiLCJhdWQiOiJteS1wcm9qZWN0LTkzNjA1LTQ1MjYxNiIsImF1dGhfdGltZSI6MTc0MTI1MTUzNywidXNlcl9pZCI6IjR6TG53RmpUWlZkcE1PM0hEQVVNUHhGbXNBYTIiLCJzdWIiOiI0ekxud0ZqVFpWZHBNTzNIREFVTVB4Rm1zQWEyIiwiaWF0IjoxNzQxMjUxNTM3LCJleHAiOjE3NDEyNTUxMzcsImVtYWlsIjoiYXJtb25kYmFnaHVteWFuOTRAZ21haWwuY29tIiwiZW1haWxfdmVyaWZpZWQiOmZhbHNlLCJmaXJlYmFzZSI6eyJpZGVudGl0aWVzIjp7ImVtYWlsIjpbImFybW9uZGJhZ2h1bXlhbjk0QGdtYWlsLmNvbSJdfSwic2lnbl9pbl9wcm92aWRlciI6InBhc3N3b3JkIn19.mD2G5Cz60YdXLsESXOZCG6oHih8cS5_2hvHZMi4nEpZz7hjcp2UmaukVibDjifCO4520kEzRcjzCwSPg8gKTvMibtu500k1W_hgq74BpcSkL5IxdC77YS7cmXKvlZJAw869zDmKW8r_-lcVLW_eAtw0BVFjK7vxwnn3lhwgYTvdje78N0W2Bl69C4nCzCCApNv89kYXjm9VS8Mhsyeo7SNgWmoAACIMjIbhfjyhkiht6wjnqS0ZgsOUSZnoaImu371Z4Hl-BiffVbOZcJFIri2NpHL3FqL-gYncZMi0nRZT4LQ2DmyVr7aCrs6-nj8vKC5UQYnaZlfVHd68buXmVTg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PATCH",
+				"header": [
+					{
+						"key": "Bearer",
+						"value": "eyJhbGciOiJSUzI1NiIsImtpZCI6ImJjNDAxN2U3MGE4MWM5NTMxY2YxYjY4MjY4M2Q5OThlNGY1NTg5MTkiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJodHRwczovL3NlY3VyZXRva2VuLmdvb2dsZS5jb20vbXktcHJvamVjdC05MzYwNS00NTI2MTYiLCJhdWQiOiJteS1wcm9qZWN0LTkzNjA1LTQ1MjYxNiIsImF1dGhfdGltZSI6MTc0MTExMzYyNCwidXNlcl9pZCI6IjR6TG53RmpUWlZkcE1PM0hEQVVNUHhGbXNBYTIiLCJzdWIiOiI0ekxud0ZqVFpWZHBNTzNIREFVTVB4Rm1zQWEyIiwiaWF0IjoxNzQxMTEzNjI0LCJleHAiOjE3NDExMTcyMjQsImVtYWlsIjoiYXJtb25kYmFnaHVteWFuOTRAZ21haWwuY29tIiwiZW1haWxfdmVyaWZpZWQiOmZhbHNlLCJmaXJlYmFzZSI6eyJpZGVudGl0aWVzIjp7ImVtYWlsIjpbImFybW9uZGJhZ2h1bXlhbjk0QGdtYWlsLmNvbSJdfSwic2lnbl9pbl9wcm92aWRlciI6InBhc3N3b3JkIn19.OQpK8rqpNyCXMreT19m42_nWOKZYO71wn2NplEyns9g5DGkcXrvsc0vpyHGTS1iJZuV2BVUIvZF6HwNtW62yi5aF31Tls9wPTPZPBCoH5nLfzZusLrVzvA9EbYfRbVG-6diRxoCM7mMnSqwd-FdwNGmVcQw42LsMbD1vP70l8fph7NZSXld8kLjf6eNTIBMX6hS0DKZCcmJryGY50Wwdh0L0M-MYDP4sBc1Iucrycb81HPHzMDyTxVtclDTmDpLjOnIXlZGX79dsR8oItbWpRfUPRvWrtumnQhefq8DaHnFZeM-cQMl_n48kc49D9Ns5GMPVVP06ybvDLnJ_q7PjPA",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"uid\": \"4zLnwFjTZVdpMO3HDAUMPxFmsAa2\"\n}\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/auth/users/roles",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"auth",
+						"users",
+						"roles"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "create user",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJSUzI1NiIsImtpZCI6ImJjNDAxN2U3MGE4MWM5NTMxY2YxYjY4MjY4M2Q5OThlNGY1NTg5MTkiLCJ0eXAiOiJKV1QifQ.eyJhZG1pbiI6dHJ1ZSwiaXNzIjoiaHR0cHM6Ly9zZWN1cmV0b2tlbi5nb29nbGUuY29tL215LXByb2plY3QtOTM2MDUtNDUyNjE2IiwiYXVkIjoibXktcHJvamVjdC05MzYwNS00NTI2MTYiLCJhdXRoX3RpbWUiOjE3NDEyNTgzMDIsInVzZXJfaWQiOiI0ekxud0ZqVFpWZHBNTzNIREFVTVB4Rm1zQWEyIiwic3ViIjoiNHpMbndGalRaVmRwTU8zSERBVU1QeEZtc0FhMiIsImlhdCI6MTc0MTI1ODMwMiwiZXhwIjoxNzQxMjYxOTAyLCJlbWFpbCI6ImFybW9uZGJhZ2h1bXlhbjk0QGdtYWlsLmNvbSIsImVtYWlsX3ZlcmlmaWVkIjpmYWxzZSwiZmlyZWJhc2UiOnsiaWRlbnRpdGllcyI6eyJlbWFpbCI6WyJhcm1vbmRiYWdodW15YW45NEBnbWFpbC5jb20iXX0sInNpZ25faW5fcHJvdmlkZXIiOiJwYXNzd29yZCJ9fQ.F0-BR7aUzSDYDrjBOrw2Z_D7FbqqJklQSli6ra76Nt1pFVxlvMTylJPAX4_Cr-t7PX2tFqqhzbqcMbBJitYA0tyG4Sn6h4kMu8aRnemiayK_DwAj6bzbVoDDoX6Pygh6T7_pyRDkOnIJ0wtIQAacVs-ex2ffwKsyl5Eq01wwhQLizdTuGuABO1YpotrtxIyY7AKdw_KSxcUte4dEhEmEYA7rZliSGZR-TBADCOnJufVVpUYhNVUbYzybNLO7UIjt4E-PoKLx1NdDrE6BotgwLnCSqyJTVwI4Kpn7UIHphH0oum6RSGwaEjKfMKxrMWan4cYNB5ZvPjz00E0R5iLsrA",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"email\": \"test_email_user_1@gmail.com\",\n    \"password\": \"password\"\n}\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/auth/create-user",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"auth",
+						"create-user"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create rule",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "[\n  {\n    \"formula\": \"monthlyIncome > (reqAmount / loanTermInMonth) * 1.5\",\n    \"failReason\": \"Monthly income is low\"\n  },\n  {\n    \"formula\": \"creditScore >= 700\",\n    \"failReason\": \"Credit score too loo\"\n  }\n]",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/rule",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"rule"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get rules",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/rule",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"rule"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Chat to get crime info",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"text\": \"hey can you give crime info 119 E Chestnut St, Glendale, CA 91205, USA for this address ?\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/crime/crime-info",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"crime",
+						"crime-info"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create Loan",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"applicantName\": \"Armonds first application\",\n    \"creditScore\": 20000,\n    \"monthlyIncome\": 1000,\n    \"requestedAmount\": 50,\n    \"loanTermMonths\": 60,\n    \"address\": \"119 E Chestnut St, Glendale, CA 91205, USA\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/loan",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"loan"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get loans",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/loan/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"loan",
+						"1"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"variable": [
+		{
+			"key": "baseURL",
+			"value": "http://localhost:3000",
+			"type": "default"
+		}
+	]
+}
